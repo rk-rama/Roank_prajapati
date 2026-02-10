@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.resume-container {
+    background-color: white;
+    width: 800px;
+    min-height: 1000px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Header Styles */
+.header {
+    background-color: #0070c0; /* Blue color from screenshot */
+    color: white;
+    padding: 30px;
+}
+
+.header h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.header h2 {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+
+.contact-info a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Layout Styles */
+.main-content {
+    display: flex;
+    padding: 20px;
+    gap: 40px;
+}
+
+.left-column {
+    flex: 1;
+}
+
+.right-column {
+    flex: 1.2;
+}
+
+/* Section Styles */
+section {
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: #0070c0;
+    font-size: 16px;
+    border-bottom: 2px solid #0070c0;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+p, li {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+.project-item, .edu-item {
+    margin-bottom: 15px;
+}
+
+strong {
+    font-weight: bold;
+    color: #000;
+}
